@@ -34,7 +34,7 @@ body{
 header{
     padding: 5px 4%; /* ESPAÇAMENTO INTERNO DOS ITENS DA NAVBAR */
     box-shadow: 0 0 20px 5px #ffffff;  /* SOMBRA BRANCA NA "SEÇÃO" DA NAVBAR */
-    background: linear-gradient(135deg,rgba(7, 39, 99, 0.9), rgba(28, 88, 168,0.9), rgba(16, 116, 188,0.9));
+    background: #003249;
 }
 
 
@@ -45,7 +45,7 @@ header .interface{
 }
 
 header a{
-    color: #fff; /* COR DOS LINKS DA NAVBAR (INICIO, SERVIÇOS, SOBRE, CONTATOS) */
+    color: #CD3D17; /* COR DOS LINKS DA NAVBAR (INICIO, SERVIÇOS, SOBRE, CONTATOS) */
     text-decoration: none; /* TIRAR SUBLINHADO DOS LINKS*/
     display: inline-block; /* NECESSÁRIO PARA USAR O TRANSFORM */
     transition: .2s;
@@ -56,12 +56,12 @@ header a{
 }
 
 header nav.menu-desktop a:hover{  /* HOVER DOS LINKS DA NAVBAR */
-    color: #1c58a8; /* TRANSFORMA PARA ESSA COR */
+    color: #003249; /* TRANSFORMA PARA ESSA COR */
     transform: scale(1.07); /* CRESCE UM POUQUINHO A LETRA OA PASSAR O CURSOR */
      text-shadow:
     0 0 15px #fff, /* ESFUMAÇADO ATRÁS DA PALAVRA */
     0 0 0px #fff; /* BRILHO DA LETRA */
-    background-color: #fff;
+    background-color: #FCFCFD;
 }
 
 header nav ul{
@@ -78,7 +78,7 @@ header nav.menu-desktop ul li{
     padding: 10px; /* ESPAÇAMENTO INTERNO DA ÁREA DE CLIQUE DO BOTÃO */
     font-size: 18px; /* TAMANHO */
     font-weight: 600; /* NEGRITO */
-    background: #fff;
+    background: #FCFCFC;
     color: #000;
     border: 0; /* TIRA AS LINHAS DE BORDA DO BOTÃO */
     border-radius: 10px; /* DEIXA OS CANTOS PONTIAGUDOS ARREDONDADOS*/
