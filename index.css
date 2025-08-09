@@ -250,6 +250,8 @@ span{
 
 .topo .txt-topo .btn-orçamento button{
     margin-top: 3%;
+    color: #CD3D17;
+    background-color: #043349; /* Aqui ficaria melhor deixar o background branco mesmo */
 }
 
 .topo .img-topo img{
