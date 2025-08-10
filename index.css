@@ -400,12 +400,13 @@ section.sobre{
         0 -4px 10px rgba(0, 0, 0, 0.8),  /* sombra pra cima */
         0  4px 10px rgba(0, 0, 0, 0.8);  /* sombra pra baixo */
     position: relative;
+    margin-top: 25px;
 }
 
 .sobre .txt-sobre {
     padding: 80px 10%;
     position: relative; /* Permite posicionar elementos filhos de forma absoluta relativa a este bloco */
-    background-image: linear-gradient(to bottom, rgba(0.6,0.7,0.8,0.8), rgba(0.6,0.7,0.8,0.3)), url(assets/quimtec\ background.webp);
+    background-image: linear-gradient(to bottom, rgba(0.6,0.7,0.8,0.8), rgba(0.6,0.7,0.8,0.7)), url(assets/Quimtec-Membros.webp);
     background-size: cover; /* Faz a imagem cobrir toda a área do fundo */
     background-position: center; /* Centraliza a imagem de fundo */
     background-repeat: no-repeat; /* Impede que a imagem de fundo se repita */
@@ -522,7 +523,7 @@ section.parceiros{
 }
 
 section.parceiros .titulo{
-    color: #072763;
+    color: #CF4620;
     text-align: center;
     width: 100%;
     padding: 40px 0;
@@ -562,7 +563,7 @@ section.parceiros .titulo{
     height: 13px;
     width: 13px;
     opacity: 0.5;
-    background: #072763;
+    background: #CD3D17;
 }
 
 .card-wrapper .swiper-pagination-bullet-active{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
@@ -570,8 +571,8 @@ section.parceiros .titulo{
 }
 
 .card-wrapper .swiper-slide-button{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
-    color: #072763; /*COR DOS BOTÕES QUE ESTÃO PASSANDO O SLIDE */
-    margin-top: -35px;
+    color: #CD3D17; /*COR DOS BOTÕES QUE ESTÃO PASSANDO O SLIDE */
+    margin-top: -15px;
 }
 /* ------------------------------------------------- ESTILO CONTATOS -------------------------------------------------*/
 
@@ -587,7 +588,7 @@ section.contatos .flex{
 }
 
 section.contatos .line-contatos{
-    padding: 20px 0;
+    padding: 10px 0px 0px 0px;
 }
 
 .borda{
@@ -607,6 +608,7 @@ section.contatos .line-contatos p a{
 section.contatos img{
     max-width: 120px;
     max-height: 120px;
+    margin-bottom: 10px;
 }
 
 
@@ -619,7 +621,7 @@ section.contatos .btn-social button{
     color: #fff; /*cor dos emojis dos botoes sociais*/
     font-size: 25px;
     cursor: pointer;
-    margin: 0 5px;
+    margin: 0px 5px 5px 5px;
     transition: .5s;
 }
 
@@ -628,6 +630,12 @@ section.contatos .btn-social button:hover{
     background-color: #fff;
     border-radius: 30%;
     border: #Fff 2px solid;
+}
+
+section.contatos .frase-final{
+    color: #fff;
+    padding: 5px 0px 5px 0px;
+    font-size: 14px;
 }
 
 footer #copyright {
@@ -765,6 +773,12 @@ footer #copyright a:hover{
         margin: 10px;
     }
 
+    section.contatos .frase-final{
+    color: #fff;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
     /* MENU MOBILE */
     .btn-abrir-menu{
         display: block;
@@ -788,5 +802,10 @@ footer #copyright a:hover{
 
     .sobre .txt-sobre p{
         font-size: 18px; 
+    }
+
+    /* CONTATOS */
+    section.contatos .frase-final{
+    font-size: 10px;
     }
 }
