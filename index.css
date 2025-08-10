@@ -8,7 +8,7 @@
 }
 
 body{
-    background-color: #072763;
+    background-color: #003249;
     height: 100vh;
 }
 
@@ -79,7 +79,7 @@ header nav.menu-desktop ul li{
     font-size: 18px; /* TAMANHO */
     font-weight: 600; /* NEGRITO */
     background: #FCFCFC;
-    color: #000;
+    color: #CF4521;
     border: 0; /* TIRA AS LINHAS DE BORDA DO BOTÃO */
     border-radius: 10px; /* DEIXA OS CANTOS PONTIAGUDOS ARREDONDADOS*/
     cursor: pointer;
@@ -90,7 +90,7 @@ header nav.menu-desktop ul li{
 .btn-orçamento button:hover{
     transform: scale(1.06);
     transition-duration: .2s;
-    color: #000;
+    color: #CF4620;
     text-shadow: 0 0 1px #fff;
     box-shadow: 0 0 20px rgba(250, 248, 248, 0.863);
 }
@@ -405,7 +405,7 @@ section.sobre{
 .sobre .txt-sobre {
     padding: 80px 10%;
     position: relative; /* Permite posicionar elementos filhos de forma absoluta relativa a este bloco */
-    background-image: linear-gradient(to bottom, rgba(0.6,0.7,0.8,0.9), rgba(0.6,0.7,0.8,0.8)), url(assets/SofTeam\ section.jpg);
+    background-image: linear-gradient(to bottom, rgba(0.6,0.7,0.8,0.8), rgba(0.6,0.7,0.8,0.3)), url(assets/quimtec\ background.webp);
     background-size: cover; /* Faz a imagem cobrir toda a área do fundo */
     background-position: center; /* Centraliza a imagem de fundo */
     background-repeat: no-repeat; /* Impede que a imagem de fundo se repita */
@@ -577,8 +577,8 @@ section.parceiros .titulo{
 
 section.contatos{
     padding: 40px 4%;
-    box-shadow: 0 0 40px 10px #1c59a8;
-    background: linear-gradient(135deg, rgba(16, 116, 188,0.9),rgba(28, 88, 168,0.9),rgba(7, 39, 99, 0.9));
+    box-shadow: 0 0 40px 10px #003349;
+    background: #003349;
     position: relative;
 }
 
@@ -591,11 +591,11 @@ section.contatos .line-contatos{
 }
 
 .borda{
-    border-top: 4px solid #fff; /*Cor da barrinha de divisão do rodapé*/
+    border-top: 4px solid #CD3D17; /*Cor da barrinha de divisão do rodapé*/
 }
 
 section.contatos .line-contatos p i{
-    color: #ffffff; /*Cor dos emojis do rodapé */
+    color: #FCFCFC; /*Cor dos emojis do rodapé */
     font-size: 22px;
 }
 
@@ -605,8 +605,8 @@ section.contatos .line-contatos p a{
 }
 
 section.contatos img{
-    max-width: 80px;
-    max-height: 80px;
+    max-width: 120px;
+    max-height: 120px;
 }
 
 
@@ -615,8 +615,8 @@ section.contatos .btn-social button{
     height: 60px;
     border-radius: 50%;
     border: 0;
-    background-color: #Fff; /*cor do fundo dos botoes sociais*/
-    color: #072763; /*cor dos emojis dos botoes sociais*/
+    background-color: #CD3D17; /*cor do fundo dos botoes sociais*/
+    color: #fff; /*cor dos emojis dos botoes sociais*/
     font-size: 25px;
     cursor: pointer;
     margin: 0 5px;
@@ -624,8 +624,8 @@ section.contatos .btn-social button{
 }
 
 section.contatos .btn-social button:hover{
-    color: #Fff;
-    background-color: #1c58a8;
+    color: #003349;
+    background-color: #fff;
     border-radius: 30%;
     border: #Fff 2px solid;
 }
@@ -754,10 +754,10 @@ footer #copyright a:hover{
 
     /* ESTILO CONTATOS */
     .logo-footer img{
-        max-width: 100px;
-        max-height: 100px;
+        width: 150px !important;
+        height: 150px !important; 
         margin-bottom: 20px;
-        margin-top: -40px;
+        margin-top: -50px;
     }
 
     .line-contatos{
