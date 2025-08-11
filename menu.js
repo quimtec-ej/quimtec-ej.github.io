@@ -49,7 +49,11 @@ var links = document.querySelectorAll('nav a','.btn-contato');
 
 links.forEach(function(link) {
     link.addEventListener('click', function(e) {
-        e.preventDefault();
+        // Verifica se o link é uma âncora interna
+        if (target && target.startsWith('#')) {
+                e.preventDefault(); // Impede o comportamento padrão apenas para âncoras
+                smoothScroll(target, 1000);
+        }
         var target = this.getAttribute('href');
         smoothScroll(target, 1000); // 1000 milliseconds = 1 segundo, ajuste conforme necessário
     });
