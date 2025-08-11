@@ -399,9 +399,8 @@ section.servicos .titulo{
 
 section.sobre{
     background: #eeeeeee5; /* COR DO GRADIENTE DA PAGINA */
-    box-shadow: 
-        0 -4px 10px rgba(0, 0, 0, 0.8),  /* sombra pra cima */
-        0  4px 10px rgba(0, 0, 0, 0.8);  /* sombra pra baixo */
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.8);  /* sombra pra cima 
+    ,0  4px 10px rgba(0, 0, 0, 0.8); sombra pra baixo */
     position: relative;
     margin-top: 25px;
 }
