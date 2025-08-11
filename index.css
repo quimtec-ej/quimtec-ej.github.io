@@ -373,20 +373,22 @@ section.servicos .titulo{
     overflow: hidden;
 }
 
-.card-wrapper .swiper-pagination-bullet{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
+.servicos-pagination .swiper-pagination-bullet{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
     height: 13px;
     width: 13px;
     opacity: 0.5;
-    background: #003249;
+    background: #CD3D17;
 }
 
-.card-wrapper .swiper-pagination-bullet-active{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
+.servicos-pagination .swiper-pagination-bullet-active{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
     opacity: 1;
 }
 
-.card-wrapper .swiper-slide-button{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
-    color: #CD3D17; /*COR DOS BOTÕES QUE ESTÃO PASSANDO O SLIDE */
-    margin-top: -35px;
+/* Cor das setas da seção de Serviços */
+.servicos .servicos-prev,
+.servicos .servicos-next {
+  color: #CD3D17; /* Exemplo de cor para a seta de serviços */
+  margin-top: -35px;
 }
 
 
@@ -519,12 +521,12 @@ section.sobre .titulo-valores{
 
 section.parceiros{
     padding: 40px 4%;
-    background: #eeeeeee5; /* COR DO GRADIENTE DA PAGINA */
+    background: linear-gradient(to bottom, #eeeeeee5 95%, #003349 100%);; /* COR DO GRADIENTE DA PAGINA */
     box-shadow: 0px -20px 80px -20px rgba(0, 0, 0, 0.3);
 }
 
 section.parceiros .titulo{
-    color: #CF4620;
+    color: #003349;
     text-align: center;
     width: 100%;
     padding: 40px 0;
@@ -560,20 +562,22 @@ section.parceiros .titulo{
     overflow: hidden;
 }
 
-.card-wrapper .swiper-pagination-bullet{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
+.parceiros-pagination .swiper-pagination-bullet{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
     height: 13px;
     width: 13px;
     opacity: 0.5;
-    background: #CD3D17;
+    background: #003249;
 }
 
-.card-wrapper .swiper-pagination-bullet-active{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
+.parceiros-pagination .swiper-pagination-bullet-active{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
     opacity: 1;
 }
 
-.card-wrapper .swiper-slide-button{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
-    color: #CD3D17; /*COR DOS BOTÕES QUE ESTÃO PASSANDO O SLIDE */
-    margin-top: -15px;
+/* Cor das setas da seção de Parceiros */
+.parceiros .parceiros-prev,
+.parceiros .parceiros-next {
+  color: #003349; /* Exemplo de cor diferente para a seta de parceiros */
+  margin-top: -15px;
 }
 /* ------------------------------------------------- ESTILO CONTATOS -------------------------------------------------*/
 

@@ -55,39 +55,60 @@ links.forEach(function(link) {
     });
 });
 
-new Swiper('.card-wrapper', {
+// Swiper para a seção de Serviços
+new Swiper('.servicos-swiper', {
   loop: true,
   spaceBetween: 30,
-
-
   autoplay: {
-    delay: 2500, // tempo entre os slides em ms (2.5 segundos)
-    disableOnInteraction: false, // continua mesmo se o usuário interagir
+    delay: 2500,
+    disableOnInteraction: false,
   },
-
-  // Pagination Bullets 
   pagination: {
-    el: '.swiper-pagination',
+    el: '.servicos-pagination',
     clickable: true,
     dynamicBullets: true,
   },
-
-  // Navigation arrows
   navigation: {
-    nextEl: '.swiper-button-next',
-    prevEl: '.swiper-button-prev',
+    nextEl: '.servicos-next',
+    prevEl: '.servicos-prev',
   },
-
-  // Breakpoints Responsivos
   breakpoints: {
     0:{
         slidesPerView: 1
     },
-
     768:{
         slidesPerView: 2
     },
+    1024:{
+        slidesPerView: 3
+    },
+  },
+});
 
+// Swiper para a seção de Parceiros
+new Swiper('.parceiros-swiper', {
+  loop: true,
+  spaceBetween: 30,
+  autoplay: {
+    delay: 2500,
+    disableOnInteraction: false,
+  },
+  pagination: {
+    el: '.parceiros-pagination',
+    clickable: true,
+    dynamicBullets: true,
+  },
+  navigation: {
+    nextEl: '.parceiros-next',
+    prevEl: '.parceiros-prev',
+  },
+  breakpoints: {
+    0:{
+        slidesPerView: 1
+    },
+    768:{
+        slidesPerView: 2
+    },
     1024:{
         slidesPerView: 3
     },
