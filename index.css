@@ -223,13 +223,13 @@ section.topo .interface{
 
 span{
     text-shadow:
-    0 0 20px #fff, /* ESFUMAÇADO ATRÁS DA PALAVRA */
+    0 0 7px #fff, /* ESFUMAÇADO ATRÁS DA PALAVRA */
     0 0 1px #fff; /* BRILHO DA LETRA */
 }
 
 .topo .txt-topo h1 span, .topo .txt-topo p span{
     text-shadow:
-    0 0 20px #fff, /* ESFUMAÇADO ATRÁS DA PALAVRA */
+    0 0 10px #fff, /* ESFUMAÇADO ATRÁS DA PALAVRA */
     0 0 1px #fff; /* BRILHO DA LETRA */
 }
 
@@ -360,9 +360,10 @@ section.servicos .titulo{
 }
 
 .card-list .card-link:hover .card-button{ /* HOVER DO BOTÃO */
-    color: #fff;
-    background: #003349;
-    border: 2px solid #CF4521; 
+    color: #CD3D17;
+    background: #fff;
+    border: 2px solid #CF4521;
+    transform: rotate(-55deg) scale(1.05);
 }
 
 .card-wrapper{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
@@ -376,7 +377,7 @@ section.servicos .titulo{
     height: 13px;
     width: 13px;
     opacity: 0.5;
-    background: #072763;
+    background: #003249;
 }
 
 .card-wrapper .swiper-pagination-bullet-active{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
@@ -384,7 +385,7 @@ section.servicos .titulo{
 }
 
 .card-wrapper .swiper-slide-button{ /* ESTRUTURA DE CONVERSA COM SWAPPER */
-    color: #072763; /*COR DOS BOTÕES QUE ESTÃO PASSANDO O SLIDE */
+    color: #CD3D17; /*COR DOS BOTÕES QUE ESTÃO PASSANDO O SLIDE */
     margin-top: -35px;
 }
 
@@ -447,7 +448,7 @@ section.sobre .flex{
     font-size: 18px; /* TAMANHO */
     font-weight: 600; /* NEGRITO */
     background: #fff;
-    color: #000;
+    color: #CD3D17;
     border: 0; /* TIRA AS LINHAS DE BORDA DO BOTÃO */
     border-radius: 10px; /* DEIXA OS CANTOS PONTIAGUDOS ARREDONDADOS*/
     cursor: pointer;
@@ -458,9 +459,9 @@ section.sobre .flex{
 .btn-orçamento-CTA button:hover{
     transform: scale(1.06);
     transition-duration: .2s;
-    color: #000;
+    color: #cd2c17;
     text-shadow: 0 0 1px #fff;
-    box-shadow: 0 0 20px rgba(250, 248, 248, 0.863);
+    box-shadow: 0 0 20px rgba(236, 88, 3, 0.863);
 }
 
 
@@ -729,8 +730,8 @@ footer #copyright a:hover{
 
     .topo .img-topo img {
         width: 100%;
-        max-width: 100px;
-        max-height: 100px;
+        max-width: 190px;
+        max-height: 190px;
         margin: 0 auto;     /* Centraliza horizontalmente */
         display: block;     /* Garante que margin auto funcione */
         animation: none;
@@ -786,6 +787,13 @@ footer #copyright a:hover{
 }
 
 @media screen and (max-width: 768px) {
+
+    .topo .img-topo img {
+        max-width: 130px;
+        max-height: 130px;
+    }
+
+
     .card-wrapper{
         margin: 0 10px 25px;
     }
