@@ -335,15 +335,25 @@ section.servicos .titulo{
     border-radius: 50px; /* CURVATURA DAS EXTREMIDADES DO BACKGROUND DOS NOMES DO SERVIÇOS */
 }
 
+.card-list .card-link:hover .badge{ /* NOME DO SERVIÇO */
+    color: #ff3300; /* COR DO NOME DO SERVIÇO*/
+    background: #cf44212a; /* COR DO BACKGROUND DO NOME DO SERVIÇO*/
+}
+
 
 .card-list .card-link .card-title{ /* DESCRIÇÃO */
     font-size: 0.7rem; /* TAMANHO DA DESCRIÇÃO */
-    color: #000; /* COR DA DESCRIÇÃO */
+    color: #003349; /* COR DA DESCRIÇÃO */
     font-weight: 500; /* NEGRITO DA DESCRIÇÃO */
     flex-grow: 1; /* O ITEM CRESCE PARA OUCPAR O ESPAÇO RESTANTE DO CONTAINER */
     max-height: 100px; /* ALTURA MÁXIMA */
     overflow-y: auto; /* CASO PASSE DA ALTURA MÁXIMA, APLICA UM SCROLL*/
     padding-right: 10px; /* ESPAÇAMENTO INTERNO DO TEXTO PARA COM O SCROLL */
+}
+
+.card-list .card-link:hover .card-title{ /* DESCRIÇÃO */
+    color: #CD3D17; /* COR DA DESCRIÇÃO */
+    transition: 0.4s ease;  
 }
 
 .card-list .card-link .card-button{ /* SETA DO CARD */
