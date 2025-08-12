@@ -470,6 +470,7 @@ section.sobre .titulo-valores{
     font-size: 40px;
     color: #CF4620; /*Cor do título da sessão*/
     align-items: center;
+    text-align: center;
     margin-bottom: -100px;
     padding: 50px 0;
 }
@@ -826,5 +827,13 @@ footer #copyright a:hover{
     /* CONTATOS */
     section.contatos .frase-final{
     font-size: 10px;
+    }
+}
+
+@media screen and (max-width: 350px) {
+    section.contatos .line-contatos p a, 
+    section.contatos .line-contatos p i{
+
+        font-size: 12px;
     }
 }
