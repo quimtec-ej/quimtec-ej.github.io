@@ -810,7 +810,7 @@ footer #copyright a:hover{
         margin: 0 10px 25px;
     }
 
-    .card-wrapper .swiper-slide-button{
+    .card-wrapper .swiper-slide-button, .servicos-card-wrapper .swiper-slide-button{
         display: none;
     }
 
