@@ -157,8 +157,8 @@ h3.titulo{
 }
 
 .menu-mobile nav ul li a{
-    color: #CF4521; /* Cor do nome do menu mobile*/
-    font-size: 30px;
+    color: #fff; /* Cor do nome do menu mobile*/
+    font-size: 20px;
     font-weight: 300;
     padding: 20px 8%;
     display: block;
